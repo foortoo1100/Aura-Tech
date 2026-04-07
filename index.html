@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أورا تيك | المنتجات التقنية الفاخرة</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Aura <span>Tech</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#shop">المنتجات</a></li>
+            <li><a href="#about">نحن</a></li>
+        </ul>
+        <div class="nav-icons">
+            <div class="cart-icon" id="cart-toggle">
+                <ion-icon name="bag-handle-outline"></ion-icon>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">ارتقِ بأسلوبك مع <span>التقنية</span> المستقبلية</h1>
+            <p class="hero-subtitle">اكتشف أحدث منتجاتنا للحوسبة، والألعاب، والرفاهية الرقمية بتصاميم تخطف الأنفاس.</p>
+            <a href="#shop" class="btn primary-btn">تسوق الآن</a>
+        </div>
+        <div class="hero-image-wrapper">
+            <img src="images/smartwatch.png" alt="Smartwatch" class="floating-img hero-img">
+            <div class="glow-orb purple"></div>
+            <div class="glow-orb cyan"></div>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section id="shop" class="shop">
+        <div class="section-title">
+            <h2>تشكيلة <span>المنتجات</span></h2>
+        </div>
+        
+        <div class="product-grid" id="product-container">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>حقيبة التسوق</h3>
+            <button class="close-cart" id="close-cart"><ion-icon name="close-outline"></ion-icon></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected by JS -->
+            <p class="empty-cart">الحقيبة فارغة، أضف بعض المنتجات!</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>المجموع:</span>
+                <span class="total-price" id="total-price">0 $</span>
+            </div>
+            <button class="btn checkout-btn">إتمام الدفع</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-content">
+            <div class="logo">Aura <span>Tech</span></div>
+            <p>المستقبل بين يديك. التكنولوجيا بأفضل حلتها.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/fo5sb/" target="_blank" class="social-icon" aria-label="Instagram">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Tech. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
